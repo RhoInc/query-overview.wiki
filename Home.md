@@ -5,7 +5,7 @@ query-overview is a JavaScript library, built using Webcharts ([1](https://githu
 #Typical Usage
 A typical chart created with query-overview looks like this when it is first loaded: 
 
-![Example](https://github.com/RhoInc/safety-shift-plot/wiki/Pics/shift_plot.JPG)
+![Example](https://github.com/RhoInc/query-overview/blob/master/img/ae_plot.PNG)
 
 The code to initialize the chart looks like this: 
 
