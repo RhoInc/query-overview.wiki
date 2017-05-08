@@ -1,6 +1,6 @@
 # Overview
-query-overview is a JavaScript library built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)) that creates an interactive bar chart showing the distribution of queries that have been issued regarding data collected in a clinical trial.
-A typical chart created with query-overview looks like this:
+_query-overview_ is a JavaScript library built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)) that creates an interactive bar chart showing the distribution of queries that have been issued regarding data collected in a clinical trial.
+A typical chart created with _query-overview_ looks like this:
 
 ![Chart](https://github.com/RhoInc/query-overview/wiki/img/chart.png)
 
