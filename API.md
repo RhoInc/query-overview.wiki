@@ -1,5 +1,5 @@
-# safetyShiftPlot(element, settings)
-A factory to create a custom [webChart chart](https://github.com/RhoInc/Webcharts/wiki/Chart) object.
+# queryOverview(element, settings)
+a factory to create a custom [webChart chart](https://github.com/RhoInc/Webcharts/wiki/Chart) object
 
 **returns:** [`chart`](https://github.com/RhoInc/Webcharts/wiki/Chart)
 
