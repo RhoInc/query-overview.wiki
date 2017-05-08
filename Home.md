@@ -26,7 +26,6 @@ Provided the input data matches the default column names the library expects, th
 The chart can be configured to facilitate non-standard data formats and to alter the chart itself. Overwrite the defaults with a custom settings object like so:
 
 ```javascript
-
     let settings = {
         form_col: 'QDATASTR',
         formDescription_col: 'QFORM',
@@ -34,9 +33,9 @@ The chart can be configured to facilitate non-standard data formats and to alter
         fieldDescription: 'QVARDESC',
         status_col: 'QSTATUS',
         groups: [
-           {value_col: 'AVISIT', label: 'Visit'}],
+            {value_col: 'AVISIT', label: 'Visit'}],
         filters: [
-           {value_col: 'QOPENBY', label: 'Query Opened by'}]
+            {value_col: 'QOPENBY', label: 'Query Opened by'}]
         details: [
             {value_col: 'QFORM', label: 'Form'},
             {value_col: 'QVARDESC', label: 'Field'},
@@ -49,7 +48,6 @@ The chart can be configured to facilitate non-standard data formats and to alter
     d3.csv('ADQUERY.csv', function(data) {
         queryOverview('body', settings).init(data);
     });
-
 ```
 
 Click [here](https://rhoinc.github.io/viz-library/examples/0013-query-overview/) to open an interactive example of query-overview.
