@@ -1,55 +1,113 @@
-#Custom Data Mappings
-Several custom settings that are not available in the base Webcharts library have been added to the safety histogram chart to facilitate data mapping. Default values are provided to map data from the AdAM data standard to the w
-Webcharts configuration object. The defaults can be overwritten to use other data standards by the user, when initializing a chart.
+# Overview
+The most straightforward way to customize query-overview is by using a configuration object whose properties describe the behavior and appearance of the chart.
+Since query-overview is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/query-overview/blob/master/src/defaultSettings.js) as [described below](#Webcharts-Settings).
+Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings. 
 
-| Settings Variable | Variable       | Description                   | Default                | Required? |
-|-------------------|----------------|-------------------------------|------------------------|-----------|
-| id_col            | Participant ID | Unique participant identifier | USUBJID                | Y         |
-| time_col          | Measure Timing | Timing of collection          | VISITN                 | Y         |
-| measure_col       | Measure        | Name of measure               | TEST                   | Y         |
-| value_col         | Value          | Value of measure              | STRESN                 | Y         |
+In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to query-overview to facilitate data mapping and other custom functionality.
+These custom settings are described in detail below.
+All defaults can be overwritten by users.
 
-#Custom appearance Settings
-Two additional custom settings, not used for data mapping, are included in this library.
+# config
+`object`
 
-| Parameter   | Default                      | Details                                                                              |
-|-------------|------------------------------|--------------------------------------------------------------------------------------|
-| start_value | null                         | Specifies a value of `settings.measure_col` to be displayed when the chart is loaded |
-| Measure     | _See details_                | Synced to the current value of 'settings.start_value'                                |
-| x_params    | {visits: null, stat: "mean"} |                                                                                      |
-| y_params    | {visits:null, stat: "mean"}  |                                                                                      |
+an object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc.
 
-# Webcharts Settings 
-The following Webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [Webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
+## config.form_col
+`string`
 
-| Parameter           | Default                                    |
-|---------------------|--------------------------------------------|
-| x.column            | 'shiftx'                                   |
-| x.type              | 'linear'                                   |
-| x.label             | 'Baseline Value'                           |
-| x.format            | '0.2f'                                     |
-| y.column            | 'shifty'                                   |
-| y.type              | 'linear'                                   |
-| y.label             | 'End of Study Value'                       |
-| y.behavior          | 'flex'                                     |
-| y.format            | '0.2f'                                     |
-| marks[0].type       | 'circle'                                   |
-| marks[0].per        | ['key']                                    |
-| marks[0].radius     | 4                                          |
-| marks[0].attributes | {'stroke-width': .5, 'fill-opacity': 0.8}  |
-| marks[0].tooltip    | 'Baseline: [shiftx], Comparison: [shifty]' |
-| gridlines           | 'xy'                                       |
-| resizable           | false                                      |
-| width               | 600                                        |
-| margin              | {right: 25, top 25}                        |
-| aspect              | 1                                          |
+property/column in the `data` object containing the form short name
 
-#Controls
-Default controls are based on columns established in the [custom data mappings](Configuration#custom-data-mappings). 
+**default:** `'form'`
 
+## config.formDescription_col
+`string`
 
-| Control Type | Column/Setting      | Control Object                                                                                                        |
-|--------------|---------------------|-----------------------------------------------------------------------------------------------------------------------|
-| Setting      | Measure             | {type: "dropdown", values: [], label: "Measure", option: "measure", require: true}                                    |
-| Setting      | Baseline visit(s)   | {type:"dropdown", values: [], label: "Baseline visit(s)", option:"x_params_visits", require: true, multiple:true}     |
-| Setting      | Comparison visit(s) | {type: "dropdown", values: [], label: "Comparison visit(s)", option: "y_params_visits", require: true, multiple:true} |
+property/column in the `data` object containing the form description
+
+**default:** `'formDescription'`
+
+## config.field_col
+`string`
+
+property/column in the `data` object containing the field short name
+
+**default:** `'field'`
+
+## config.fieldDescription_col
+`string`
+
+property/column in the `data` object containing the field description
+
+**default:** `'fieldDescription'`
+
+## config.status_col
+`string`
+
+property/column in the `data` object containing the query status
+
+**default:** `'status'`
+
+## config.groups
+`array`
+
+array of objects defining additional groupings
+
+**default:** `null`
+
+### groups[].value_col
+`string`
+
+property/column in the `data` object on which to group; each value appears on the y-axis
+
+### groups[].label
+`string`
+
+group label
+
+## config.filters
+`array`
+
+array of objects defining additional data filters
+
+**default:** `null`
+
+### filters[].value_col
+`string`
+
+property/column in the `data` object on which to filter; each value appears as a selection in a dropdown
+
+### filters[].label
+`string`
+
+filter label
+
+## config.details
+`array`
+
+array of objects defining the columns in the query listing
+
+**default:** `null`
+
+### details[].value_col
+`string`
+
+property/column in the `data` object to print in the listing
+
+### details[].label
+`string`
+
+listing column header
+
+## config.cutoff
+`number` or `string`
+
+initial number of groups to display
+
+**default:** `10` (other default options include `25` and `'All'`; user can specify a custom numbr of groups to display as well)
+
+## config.alphabetize
+`boolean`
+
+group sort
+
+**default:** `false` (`false` sorts the y-axis by descending prevalence)
