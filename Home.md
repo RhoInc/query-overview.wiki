@@ -4,7 +4,7 @@ A typical chart created with query-overview looks like this:
 
 ![Chart](https://github.com/RhoInc/query-overview/wiki/img/chart.PNG)
 
-Clicking on the bars outputs a listing of the queries themselves: 
+Clicking on a bar outputs a listing of the queries themselves: 
 
 ![Listing](https://github.com/RhoInc/query-overview/wiki/img/listing.PNG)
 
