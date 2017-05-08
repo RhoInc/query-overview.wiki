@@ -57,7 +57,7 @@ array of objects defining additional groupings
 ### groups[].value_col
 `string`
 
-property/column in the `data` object on which to group; each value appears on the y-axis
+property/column in the `data` object on which to group, each value of which appears on the y-axis
 
 ### groups[].label
 `string`
@@ -74,7 +74,7 @@ array of objects defining additional data filters
 ### filters[].value_col
 `string`
 
-property/column in the `data` object on which to filter; each value appears as a selection in a dropdown
+property/column in the `data` object on which to filter, each value of which appears as a selection in a dropdown
 
 ### filters[].label
 `string`
@@ -111,3 +111,38 @@ initial number of groups to display
 group sort
 
 **default:** `false` (`false` sorts the y-axis by descending prevalence)
+
+# Webcharts settings
+Many Webcharts appearance settings are set by default in the [defaultSettings.js file](https://github.com/RhoInc/query-overview/blob/master/src/defaultSettings.js).
+Defaults are as follows, and can be overwritten by the user: 
+
+```javascript
+  x: {
+    label: "# of Queries",
+    behavior: "flex"
+  },
+  y: {
+    type: "ordinal",
+    column: "Form",
+    sort: "total-descending"
+  },
+  marks: [
+    {
+      type: "bar",
+      per: ["Form"],
+      split: "Status",
+      arrange: "stacked",
+      summarizeX: "count",
+      tooltip: "[Status] - $x queries"
+    }
+  ],
+  color_by: "Status",
+  color_dom: null, // set in syncSettings()
+  legend: {
+    location: "top",
+    label: "Query Status",
+    order: null // set in syncSettings()
+  },
+  range_band: 15,
+  margin: { right: "50" } // room for count annotation
+```
