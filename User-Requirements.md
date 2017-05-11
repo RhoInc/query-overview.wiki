@@ -38,3 +38,6 @@ By moving a mouse cursor over a bar in the chart, users can display metadata for
 
 ## Linked Table
 Clicking a bar will open a table underneath the chart that contains a detailed listing of query records. This linked table contains the query's form, field, status, marking group, site, related participant ID, visit, date of query, query text, form description, and field description. When the table appears, the selected bar will display a bold black line inside of that bar. When a user clicks the Clear Listing box located above the table, the black line disappears along with the detailed table.
+
+## Reset Button
+The Reset chart button on the top-right of the chart can be pressed at any time to reset the chart to its default settings. Selecting this button will remove all user manipulations, so it is intended to be used only when the user wants to refresh the settings on the entire chart.
