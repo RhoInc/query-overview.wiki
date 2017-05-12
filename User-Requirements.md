@@ -3,11 +3,11 @@
 ## Group by Drop-down
 This drop-down menu is used to filter the data by a selected group. One group by variable can be selected at a time. The default group variable is set to form, but the default can be adjusted to any group upon the project team's request. Selecting a group will display the study's query data by group.
 
-## Form Filter
-This drop-down menu is used to filter the data by a selected form. The default form is set to show all forms in the data set, but the default value can be adjusted to any form upon the project team's request. Users can select any form included in the data.  Selecting a form will display the query data associated with that form.
-
 ### Y-Axis Label Filter
 In addition to the group by filter above, a user can also opt to group by form and then subset by filed. To use, this functionality, set the Group by filter to display form data and click on a form name on the y-axis to view the field data within that form. To reset the chart, users can opt to Group by another variable or refresh the page.
+
+## Form Filter
+This drop-down menu is used to filter the data by a selected form. The default form is set to show all forms in the data set, but the default value can be adjusted to any form upon the project team's request. Users can select any form included in the data.  Selecting a form will display the query data associated with that form.
 
 ## Marking Group Filter
 This drop-down menu is used to filter the data by marking group, or the group who opened the query. The default setting is configured to show all marking groups, but the default can be adjusted to any marking group upon the project team's request. The marking groups included come from the groups represented in the data. Selecting a marking group will display the query data associated with that group.
