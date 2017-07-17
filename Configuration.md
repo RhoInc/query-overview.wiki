@@ -115,7 +115,7 @@ group sort
 ## config.exportData
 `boolean`
 
-allow export of data
+Add a "Download Current Query Data" button that exports query data (one record per query) for the current view when clicked.
 
 **default:** `false`
 
