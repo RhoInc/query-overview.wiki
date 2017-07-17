@@ -112,6 +112,13 @@ group sort
 
 **default:** `false` (`false` sorts the y-axis by descending prevalence)
 
+## config.exportData
+`boolean`
+
+allow export of data
+
+**default:** `false`
+
 # Webcharts settings
 Many Webcharts appearance settings are set by default in the [defaultSettings.js file](https://github.com/RhoInc/query-overview/blob/master/src/defaultSettings.js).
 Defaults are as follows, and can be overwritten by the user: 
