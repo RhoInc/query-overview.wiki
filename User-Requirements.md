@@ -41,3 +41,6 @@ Clicking a bar will open a table underneath the chart that contains a detailed l
 
 ## Reset Button
 The Reset chart button on the top-right of the chart can be pressed at any time to reset the chart to its default settings. Selecting this button will remove all user manipulations, so it is intended to be used only when the user wants to refresh the settings on the entire chart.
+
+## Download the data
+By entering the following settings {"exportData":true}, users can download the data as a CSV. The CSV file will contain all of the data if no filters have been utilized. If filters have been used, the CSV file will contain the resulting data. The CSV download will be named queries.csv.
