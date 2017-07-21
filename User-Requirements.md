@@ -31,7 +31,7 @@ This toggle option allows the user to view a selected number of query data group
 The chart includes the option to alphabetize the query data. This feature can be accessed by clicking the box underneath the Alphabetical? text located above the chart. To return to the pre-sorted view, the user can uncheck the box by clicking in it again. The box is not checked by default, so the data will not be alphabetized when the chart is rendered.
 
 ## Filter using Legend
-In addition to the query status filter, users can filter the data by query status using the query status legend. This feature can be employed by clicking on a colored box or the query status description next to it. Upon clicking, the data will filter to show only that query status and the status filter above the chart will also reflect this action. To reset the data, ctlr+click on all of the statuses to view all of the data again.
+In addition to the query status filter, users can filter the data by query status using the query status legend. This feature can be employed by clicking on a colored box or the query status description next to it. Upon clicking, the data will filter to show only that query status and the status filter above the chart will also reflect this action. To reset the data, click on all of the statuses or the Reset chart button to view all of the data again.
 
 ## Hover 
 By moving a mouse cursor over a bar in the chart, users can display metadata for each bar. Hovering the cursor over a particular bar will display the status and number of queries represented  in that bar's range. Users can also hover over a form or field label on the y-axis to show the full name of that form or field.
