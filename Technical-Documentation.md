@@ -1,4 +1,4 @@
-# User Requirements
+# Technical Documentation
 
 ## Group by Drop-down
 This drop-down menu is used to filter the data by a selected group. One group by variable can be selected at a time. The default group variable is set to Form, but the default can be adjusted to any group upon the project team's request. Selecting a group will display the study's query data by that group.
