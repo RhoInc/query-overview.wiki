@@ -1,46 +1,94 @@
 # Technical Documentation
 
-## Group by Drop-down
+## Functional Specifications
+
+### Group by Drop-down
 This drop-down menu is used to filter the data by a selected group. One group by variable can be selected at a time. The default group variable is set to Form, but the default can be adjusted to any group upon the project team's request. Selecting a group will display the study's query data by that group.
 
-### Y-Axis Label Filter
+#### Y-Axis Label Filter
 In addition to the group by filter above, a user can also opt to group by form and then subset by field. To use, this functionality, set the Group by filter to Form and click on a form name on the y-axis to view the field data within that form. To reset the chart, users can opt to Group by another variable, refresh the page, or click the Reset chart button.
 
-## Form Filter
+### Form Filter
 This drop-down menu is used to filter the data by a selected form. The default is set to show all forms in the data set, but the default value can be adjusted to any form upon the project team's request. Users can select any form included in the data.  Selecting a form will display the query data associated with that form.
 
-## Marking Group Filter
+### Marking Group Filter
 This drop-down menu is used to filter the data by marking group, or the group who opened the query. This filter does not show by default, but can be configured to show upon the project team's request. The marking groups included come from the groups represented in the data. Selecting a marking group will display the query data associated with that group.
 
-## Visit Filter
+### Visit Filter
 This menu displays a listing of the  visits captured in the data set. This filter does not show by default, but can be configured to show upon the project team's request. Users can select any visit included in the data.  Selecting a visit will display the query data associated with that visit.
 
-## Status Filter
+### Status Filter
 This menu displays a listing of the  statuses in the data set. Users can select one or more at a time to filter the data by that status. The current query statuses captured are Answered, Cancelled, Closed, and Open. The default is to display all query statuses. 
 
-## Site Filter
+### Site Filter
 This menu is used to filter the data by site. The default site is set to show all sites in the data set, but the default can be adjusted to any site upon the project team's request. Users can select any site included in the data. Selecting a site will display the query data associated with that site.
 
-## Toggle Between Bar Arrangement
+### Toggle Between Bar Arrangement
 This toggle option allows the user to view the query data by a stacked or grouped bar chart. Selecting to view the bar chart in a stacked arrangement presents the number of total queries in a particular group by category. Selecting to view the bar chart in a grouped arrangement presents the group data side-by-side. The chart defaults to display the query data using the stacked bar arrangement.
 
-## Show first N groups
+### Show first N groups
 This toggle option allows the user to view a selected number of query data groups. Users can opt to show only the first 10, first 25, or all of the groups in the data set. Selecting the option to show the first 10 groups will show data for the 10 groups that have the most data associated with them. Selecting the option to show the first 25 groups will show data for the 25 groups that have the most data associated with them. Selecting the option to show all groups will show every group that is represented in the data. The chart defaults to display the first 10 groups.
 
-## Alphabetize
+### Alphabetize
 The chart includes the option to alphabetize the query data. This feature can be accessed by clicking the box underneath the Alphabetical? text located above the chart. To return to the pre-sorted view, the user can uncheck the box by clicking in it again. The box is not checked by default, so the data will not be alphabetized when the chart is rendered.
 
-## Filter using Legend
+### Filter using Legend
 In addition to the query status filter, users can filter the data by query status using the query status legend. This feature can be employed by clicking on a colored box or the query status description next to it. Upon clicking, the data will filter to show only that query status and the status filter above the chart will also reflect this action. To reset the data, click on all of the statuses or the Reset chart button to view all of the data again.
 
-## Hover 
+### Hover 
 By moving a mouse cursor over a bar in the chart, users can display metadata for each bar. Hovering the cursor over a particular bar will display the status and number of queries represented  in that bar's range. Users can also hover over a form or field label on the y-axis to show the full name of that form or field.
 
-## Linked Table
+### Linked Table
 Clicking a bar will open a table underneath the chart that contains a detailed listing of query records. This linked table contains the query's form, field, status, marking group, site, related participant ID, visit, date of query, query text, form description, and field description. When the table appears, the selected bar will display a bold black line inside of that bar. When a user clicks the Clear Listing box located above the table, the black line disappears along with the detailed table.
 
-## Reset Button
+### Reset Button
 The Reset chart button on the top-right of the chart can be pressed at any time to reset the chart to its default settings. Selecting this button will remove all user manipulations, so it is intended to be used only when the user wants to refresh the settings on the entire chart.
 
-## Download the data
+### Download the data
 By entering the following settings {"exportData":true}, users can download the data as a CSV. The CSV file will contain all of the data if no filters have been utilized. If filters have been used, the CSV file will contain the resulting data. The CSV download will be named queries.csv.
+
+## Regression Tests
+### Filters and Controls
+- Change the input on the Group by filter, confirm that the data groups by the selected variable.
+- When the data is grouped by Form, change the input on the Form filter, confirm that the chart updates
+- When the data is grouped by form, select the form label and confirm you can view the form: field data for the selected form.
+- Select an option from the status filter, confirm the chart updates and the status is marked in the legend by a sheer grey box.
+- Select a status label/colored box from the Query Status legend and confirm the chart updates.
+- Confirm the status is marked in the legend by a sheer grey box and the status is highlighted in the Status filter.
+- Change the input on the Site filter, confirm the chart updates.
+- When bar arrangement is set to stacked, confirm that the y-axis has one bar for each variable.
+- When bar arrangement is set to grouped, confirm that the y-axis has a set of bars for each status within a variable.
+- When Group by is set to Form: Field, confirm that it displays 10 results.
+- When Group by is set to Form: Field, select 25 under Show first N groups and confirm that it displays 25 results.
+- When Group by is set to Form: Field, select All under Show first N groups and confirm that it displays >25 results.
+- Select the checkbox underneath Alphabetical? and confirm that the data has been alphabetized.
+- Unselect the checkbox underneath Alphabetical? and confirm that the data returns to the default order.
+- Enter the following settings to render the marking groups filter. Change the input on the filter and confirm the chart updates.
+{
+"filters": [
+{
+"value_col": "Visit/Folder",
+"label": "Visit"
+},
+{
+"value_col": "Query Open By: Marking Group",
+"label": "Marking Group"
+}
+]
+}
+- When the previous settings objects have been entered, change the input on the Visit filter and confirm the chart updates.
+
+### Hover
+- Hover over a form label to show the form name.
+- Hover over a form: field label to show the form and field name.
+- Hover over a bar to show the number of queries associated with that group and status.
+
+### Data Listing and Download
+- Confirm that clicking on a bar will open a linked table of records associated with that bar and the bar is filled in with a black line.
+- When the listing is open, change the input on the data filters, confirm that the listing disappears along with the black line in the associated bar.
+- When the listing is open, confirm that the Clear listing button causes the listing to disappear along with the black line in the associated bar.
+- Confirm that entering the following settings in the CAT will show the option to download the data file:
+{"exportData":true}
+
+### Reset Chart
+- When the filters and controls have been used, confirm that selecting the Reset chart button clears the input and returns the chart it its default settings.
