@@ -1,155 +1,209 @@
-# Overview
-The most straightforward way to customize query-overview is by using a configuration object whose properties describe the behavior and appearance of the chart.
-Since query-overview is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/query-overview/blob/master/src/defaultSettings.js) as [described below](#Webcharts-Settings).
-Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings. 
+The most straightforward way to customize query-overview is by using a configuration object whose properties describe the behavior and appearance of the chart. Since query-overview is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/query-overview/blob/master/src/defaultSettings.js) as [described below](#Webcharts-Settings). Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings.
 
-In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to query-overview to facilitate data mapping and other custom functionality.
-These custom settings are described in detail below.
-All defaults can be overwritten by users.
+In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to query-overview to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be overwritten by users.
 
-# config
-`object`
+# Renderer-specific settings
+The sections below describe each query-overview setting as of version 1.1.3.
 
-an object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc.
-
-## config.form_col
+## settings.form_col
 `string`
 
-property/column in the `data` object containing the form short name
+form variable name
 
-**default:** `'form'`
+**default:** `"Datastr"`
 
-## config.formDescription_col
+
+
+## settings.formDescription_col
 `string`
 
-property/column in the `data` object containing the form description
+form description variable name
 
-**default:** `'formDescription'`
+**default:** `"Form"`
 
-## config.field_col
+
+
+## settings.field_col
 `string`
 
-property/column in the `data` object containing the field short name
+field variable name
 
-**default:** `'field'`
+**default:** `"Field Name"`
 
-## config.fieldDescription_col
+
+
+## settings.fieldDescription_col
 `string`
 
-property/column in the `data` object containing the field description
+field description variable name
 
-**default:** `'fieldDescription'`
+**default:** `"Field"`
 
-## config.status_col
+
+
+## settings.status_col
 `string`
 
-property/column in the `data` object containing the query status
+query status variable name
 
-**default:** `'status'`
+**default:** `"Query Status"`
 
-## config.groups
+
+
+## settings.status_order
 `array`
 
-array of objects defining additional groupings
+an array of query statuses that dictates how they are ordered in the legend and chart
 
-**default:** `null`
+**default:** 
+```
+[
+  "Open",
+  "Answered",
+  "Closed",
+  "Cancelled"
+]
+```
 
-### groups[].value_col
+
+
+## settings.site_col
 `string`
 
-property/column in the `data` object on which to group, each value of which appears on the y-axis
+site variable name
 
-### groups[].label
-`string`
+**default:** `"Site Name"`
 
-group label
 
-## config.filters
+
+## settings.groups
 `array`
 
-array of objects defining additional data filters
+an array of group-by variables by which to group queries on the y-axis
 
-**default:** `null`
+**default:** none
 
-### filters[].value_col
+### settings.groups[].value_col
 `string`
 
-property/column in the `data` object on which to filter, each value of which appears as a selection in a dropdown
+Group-by Variable
 
-### filters[].label
+**default:** none
+
+### settings.groups[].label
 `string`
 
-filter label
+Group-by Label
 
-## config.details
+**default:** none
+
+
+
+## settings.filters
 `array`
 
-array of objects defining the columns in the query listing
+an array of filter variables with which to filter the data
 
-**default:** `null`
+**default:** none
 
-### details[].value_col
+### settings.filters[].value_col
 `string`
 
-property/column in the `data` object to print in the listing
+Filter Variable
 
-### details[].label
+**default:** none
+
+### settings.filters[].label
 `string`
 
-listing column header
+Filter Label
 
-## config.cutoff
-`number` or `string`
+**default:** none
 
-initial number of groups to display
 
-**default:** `10` (other default options include `25` and `'All'`; user can specify a custom numbr of groups to display as well)
 
-## config.alphabetize
+## settings.details
+`array`
+
+an array of detail variables which will print in the detail listing
+
+**default:** none
+
+### settings.details[].value_col
+`string`
+
+Detail Listing Variable
+
+**default:** none
+
+### settings.details[].label
+`string`
+
+Detail Listing Column Header
+
+**default:** none
+
+
+
+## settings.cutoff
+`number`
+
+a value that limits the number of groups displayed on the y-axis
+
+**default:** `10`
+
+
+
+## settings.alphabetize
 `boolean`
 
-group sort
+sort groups on the y-axis alphanumerically; by default groups are sorted by descending frequency
 
-**default:** `false` (`false` sorts the y-axis by descending prevalence)
+**default:** `false`
 
-## config.exportData
+
+
+## settings.exportable
 `boolean`
 
-Added in v1.1. Add a "Download Current Query Data" button that exports query data (one record per query) for the current view when clicked.
+allow the export of data to .csv via a button beneath the detail listing
 
 **default:** `false`
 
 # Webcharts settings
-Many Webcharts appearance settings are set by default in the [defaultSettings.js file](https://github.com/RhoInc/query-overview/blob/master/src/defaultSettings.js).
-Defaults are as follows, and can be overwritten by the user: 
+The object below contains each Webcharts setting as of version 1.1.3.
 
-```javascript
-  x: {
-    label: "# of Queries",
-    behavior: "flex"
-  },
-  y: {
-    type: "ordinal",
-    column: "Form",
-    sort: "total-descending"
-  },
-  marks: [
-    {
-      type: "bar",
-      per: ["Form"],
-      split: "Status",
-      arrange: "stacked",
-      summarizeX: "count",
-      tooltip: "[Status] - $x queries"
-    }
-  ],
-  color_by: "Status",
-  color_dom: null, // set in syncSettings()
-  legend: {
-    location: "top",
-    label: "Query Status",
-    order: null // set in syncSettings()
-  },
-  range_band: 15,
-  margin: { right: "50" } // room for count annotation
+```
+{
+    x: {
+        label: '# of Queries',
+        behavior: 'flex'
+    },
+    y: {
+        type: 'ordinal',
+        column: null, // set in syncSettings()
+        label: 'Form',
+        sort: 'total-descending'
+    },
+
+    marks: [
+        {
+            type: 'bar',
+            per: [null], // set in syncSettings()
+            split: null, // set in syncSettings()
+            arrange: 'stacked',
+            summarizeX: 'count',
+            tooltip: null // set in syncSettings()
+        }
+    ],
+    color_by: null, // set in syncSettings()
+    color_dom: null, // set in syncSettings()
+    legend: {
+        location: 'top',
+        label: 'Query Status',
+        order: null // set in syncSettings()
+    },
+    range_band: 15,
+    margin: { right: '50' } // room for count annotation
+}
 ```
