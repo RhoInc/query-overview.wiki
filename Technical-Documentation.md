@@ -49,12 +49,18 @@ By entering the following settings {"exportData":true}, users can download the d
 
 ## Regression Tests
 ### Filters and Controls
+-Confirm that the selectors, filters, chart and data listing all display by default.
 - Change the input on the Group by filter, confirm that the data groups by the selected variable.
+- Confirm the new Status Group Filter is present and defaulted to Query Age Category.
+- Confirm that you can change the Status Group selection to Query Status and that the chart and table both change accordingly.
+- Confirm that the Form, Site, Query Age Category, and Query Status filters are all present and that all options in each filter are selected by default.
+- Confirm that the filters are all multi-select and you can Ctrl+click selections off and on in each filter.
 - When the data is grouped by Form, change the input on the Form filter, confirm that the chart updates
 - When the data is grouped by form, select the form label and confirm you can view the form: field data for the selected form.
-- Select an option from the status filter, confirm the chart updates and the status is marked in the legend by a sheer grey box.
-- Select a status label/colored box from the Query Status legend and confirm the chart updates.
-- Confirm the status is marked in the legend by a sheer grey box and the status is highlighted in the Status filter.
+- Confirm that when Query Age Category is selected in the Status Group, then the chart is labeled Query Age Category and the Query Age Category filters are displayed across the top of the chart. Selected Query Age Category filters should be reflected in the chart and their status should be marked in the legend by a sheer grey box.
+- Confirm you can select/un-select a Age Category label/colored box from the Query Age Category legend and confirm the chart updates.
+- Confirm that you changing the Status Group to Query Status updates the chart label to Query Status and the legend options to the Query Status filters, and that the chart itself updates.
+- Confirm the filters selected in the legend are marked by a sheer grey box and those not selected are not highlighted. Confirm that the same filters are highlighted in the Query Age Category or Query Status filter box.
 - Change the input on the Site filter, confirm the chart updates.
 - When bar arrangement is set to stacked, confirm that the y-axis has one bar for each variable.
 - When bar arrangement is set to grouped, confirm that the y-axis has a set of bars for each status within a variable.
@@ -78,17 +84,20 @@ By entering the following settings {"exportData":true}, users can download the d
 }
 - When the previous settings objects have been entered, change the input on the Visit filter and confirm the chart updates.
 
-### Hover
+### Chart
 - Hover over a form label to show the form name.
 - Hover over a form: field label to show the form and field name.
 - Hover over a bar to show the number of queries associated with that group and status.
+- Click on a bar to highlight it and then confirm that the data listing table updates to only show records from the selected bar.
+- Confirm that you can click on and select/highlight multiple bars in the chart, and that the data listing updates and adds records accordingly.
 
 ### Data Listing and Download
 - Confirm that clicking on a bar will open a linked table of records associated with that bar and the bar is filled in with a black line.
 - When the listing is open, change the input on the data filters, confirm that the listing disappears along with the black line in the associated bar.
 - When the listing is open, confirm that the Clear listing button causes the listing to disappear along with the black line in the associated bar.
-- Confirm that entering the following settings in the CAT will show the option to download the data file:
-{"exportData":true}
+- Confirm that the export CSV button displays by default at the bottom of the data listing.
+- Confirm that entering the following settings in the CAT will hide the option to download the data file:
+{"exportData":false}
 
 ### Reset Chart
 - When the filters and controls have been used, confirm that selecting the Reset chart button clears the input and returns the chart it its default settings.
