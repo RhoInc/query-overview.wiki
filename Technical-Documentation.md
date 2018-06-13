@@ -59,7 +59,7 @@ By entering the following settings {"exportData":true}, users can download the d
 - When the data is grouped by form, select the form label and confirm you can view the form: field data for the selected form.
 - Confirm that when Query Age Category is selected in the Status Group, then the chart is labeled Query Age Category and the Query Age Category filters are displayed across the top of the chart. Selected Query Age Category filters should be reflected in the chart and their status should be marked in the legend by a sheer grey box.
 - Confirm you can select/un-select a Age Category label/colored box from the Query Age Category legend and confirm the chart updates.
-- Confirm that you changing the Status Group to Query Status updates the chart label to Query Status and the legend options to the Query Status filters, and that the chart itself updates.
+- Confirm that changing the Status Group to Query Status updates the chart label to Query Status and the legend options to the Query Status filters, and that the chart itself updates.
 - Confirm the filters selected in the legend are marked by a sheer grey box and those not selected are not highlighted. Confirm that the same filters are highlighted in the Query Age Category or Query Status filter box.
 - Change the input on the Site filter, confirm the chart updates.
 - When bar arrangement is set to stacked, confirm that the y-axis has one bar for each variable.
