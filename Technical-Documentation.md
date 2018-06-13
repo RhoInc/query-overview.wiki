@@ -92,12 +92,12 @@ By entering the following settings {"exportData":true}, users can download the d
 - Confirm that you can click on and select/highlight multiple bars in the chart, and that the data listing updates and adds records accordingly.
 
 ### Data Listing and Download
-- Confirm that clicking on a bar will open a linked table of records associated with that bar and the bar is filled in with a black line.
-- When the listing is open, change the input on the data filters, confirm that the listing disappears along with the black line in the associated bar.
-- When the listing is open, confirm that the Clear listing button causes the listing to disappear along with the black line in the associated bar.
+- Confirm that the data listing is always visible below the chart.
+- Confirm that changing the input on the data filters causes the data listing to change what it displays to match the chosen filters.
+- Confirm that selecting bars in the chart causes the data listing to change what it displays to match the selected bar(s).
+- Confirm that search and sorting work in the data listing.
+- Confirm that the Reset listing button resets the data listing to match the default view that corresponds to selected filters, and removes any search term or sorting that was in place.
 - Confirm that the export CSV button displays by default at the bottom of the data listing.
-- Confirm that entering the following settings in the CAT will hide the option to download the data file:
-{"exportData":false}
 
 ### Reset Chart
 - When the filters and controls have been used, confirm that selecting the Reset chart button clears the input and returns the chart it its default settings.
