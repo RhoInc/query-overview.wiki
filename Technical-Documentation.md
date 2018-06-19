@@ -1,13 +1,22 @@
 # Functional Specifications
 
-## Group by Drop-down
-This drop-down menu is used to filter the data by a selected group. One group by variable can be selected at a time. The default group variable is set to Form, but the default can be adjusted to any group upon the project team's request. Selecting a group will display the study's query data by that group.
+## Group by Variable
+This drop-down menu is used to group the data by a selected variable. One group by variable can be selected at a time. The default group variable is set to Form, but the default can be adjusted to any group upon the project team's request. Selecting a group will display the study's query data by that group.
 
 ### Y-Axis Label Filter
 In addition to the group by filter above, a user can also opt to group by form and then subset by field. To use, this functionality, set the Group by filter to Form and click on a form name on the y-axis to view the field data within that form. To reset the chart, users can opt to Group by another variable, refresh the page, or click the Reset chart button.
 
+## Group by Status
+This drop-down menu is used to group the data by pre-defined status categories. One group by variable can be selected at a time. The default group variable is set to Query Age Category, but the default can be adjusted to any group upon the project team's request. Selecting a group will display the study's query data by that group and adjust the interactive listing to reflect the grouping.
+
+## Filter using Legend
+In addition to the status group filter, users can filter the data using the associated legend. When a user groups by a status, a legend will appear allowing users to view and interact with the options in that category. Users can interact with the legend by clicking on a colored box or the status description next to it. Upon clicking, the data will filter to show only that status and the status filter above the chart will also reflect this action. To reset the data, click on all of the statuses or the Reset chart button to view all of the data again.
+
 ## Form Filter
-This drop-down menu is used to filter the data by a selected form. The default is set to show all forms in the data set, but the default value can be adjusted to any form upon the project team's request. Users can select any form included in the data.  Selecting a form will display the query data associated with that form.
+This multi-select menu is used to filter the data by a selected form. Users can select any forms included in the data and the chart and interactive data listing will update with their selections. The default is set to show all forms in the data set.
+
+## Site Filter
+This menu is used to filter the data by site. Users can select multiple sites at a time and the chart and interactive data listing will update with their selections. The default site is set to show all sites in the data set. 
 
 ## Marking Group Filter
 This drop-down menu is used to filter the data by marking group, or the group who opened the query. This filter does not show by default, but can be configured to show upon the project team's request. The marking groups included come from the groups represented in the data. Selecting a marking group will display the query data associated with that group.
@@ -15,11 +24,11 @@ This drop-down menu is used to filter the data by marking group, or the group wh
 ## Visit Filter
 This menu displays a listing of the  visits captured in the data set. This filter does not show by default, but can be configured to show upon the project team's request. Users can select any visit included in the data.  Selecting a visit will display the query data associated with that visit.
 
+## Query Age Filter 
+The multi-select allows the user to choose multiple categories of query ages to view within the chart and the interactive listing. User can select a group by clicking within the filter or select multiple by using CTRL + click to choose more than one option. The user has the ability to click on a selected option again to remove it. The filter defaults to show all age categories.
+
 ## Status Filter
 This menu displays a listing of the  statuses in the data set. Users can select one or more at a time to filter the data by that status. The current query statuses captured are Answered, Cancelled, Closed, and Open. The default is to display all query statuses. 
-
-## Site Filter
-This menu is used to filter the data by site. The default site is set to show all sites in the data set, but the default can be adjusted to any site upon the project team's request. Users can select any site included in the data. Selecting a site will display the query data associated with that site.
 
 ## Toggle Between Bar Arrangement
 This toggle option allows the user to view the query data by a stacked or grouped bar chart. Selecting to view the bar chart in a stacked arrangement presents the number of total queries in a particular group by category. Selecting to view the bar chart in a grouped arrangement presents the group data side-by-side. The chart defaults to display the query data using the stacked bar arrangement.
@@ -30,14 +39,14 @@ This toggle option allows the user to view a selected number of query data group
 ## Alphabetize
 The chart includes the option to alphabetize the query data. This feature can be accessed by clicking the box underneath the Alphabetical? text located above the chart. To return to the pre-sorted view, the user can uncheck the box by clicking in it again. The box is not checked by default, so the data will not be alphabetized when the chart is rendered.
 
-## Filter using Legend
-In addition to the query status filter, users can filter the data by query status using the query status legend. This feature can be employed by clicking on a colored box or the query status description next to it. Upon clicking, the data will filter to show only that query status and the status filter above the chart will also reflect this action. To reset the data, click on all of the statuses or the Reset chart button to view all of the data again.
-
 ## Hover 
 By moving a mouse cursor over a bar in the chart, users can display metadata for each bar. Hovering the cursor over a particular bar will display the status and number of queries represented  in that bar's range. Users can also hover over a form or field label on the y-axis to show the full name of that form or field.
 
-## Linked Table
-A table is located underneath the chart that contains a detailed listing of query records. This linked table contains the query's form, field, status, marking group, site, related participant ID, visit, date of query, query text, form description, and field description. The table will update automatically based on what that user inputs for the filters and controls.
+## Interactive Bars
+The chart contains bars that visually depict the query data. These bars are interactive and can be selected by the user to filter the interactive listing below the chart. The user can select one or more bars at a time and selecting a bar will apply a black fill to the inside of the bar. Any bar selection can be cleared by clicking on the bar(s) again or resetting the chart.
+
+## Interactive Listing
+An interactive listing is located underneath the chart that contains a detailed table of query records. This interactive table contains the query's data stream, field name, query status, marking group, site, related participant ID, visit/folder, date query was opened, date query was closed, query age, query age category, query text, form description, and field description. The table will update automatically based on what that user inputs for the filters and controls.
 
 ## Reset Button
 The Reset chart button on the top-right of the chart can be pressed at any time to reset the chart to its default settings. Selecting this button will remove all selections and filters within the chart. Resetting the chart will also reset the linked table to show all of the data.
