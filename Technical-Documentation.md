@@ -60,11 +60,12 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Change the input on the Group by filter, confirm that the data groups by the selected variable.
 - Confirm the new Status Group Filter is present and defaulted to Query Age Category.
 - Confirm that you can change the Status Group selection to Query Status and that the chart and table both change accordingly.
-- Confirm that the Form, Site, Query Age Category, and Query Status filters are all present and that all options in each filter are selected by default.
+- Confirm that the Query Age Category, Query Status, Form, Site, Marking Group, and Visit/Folder filters are all present and that all options in each filter are selected by default.
 - Confirm that the filters are all multi-select and you can Ctrl+click selections off and on in each filter.
 - When the data is grouped by Form, change the input on the Form filter, confirm that the chart updates
 - When the data is grouped by form, select the form label and confirm you can view the form: field data for the selected form.
 - Confirm that when Query Age Category is selected in the Status Group, then the chart is labeled Query Age Category and the Query Age Category filters are displayed across the top of the chart. Selected Query Age Category filters should be reflected in the chart and their status should be marked in the legend by a sheer grey box.
+- Confirm that the Query Age Category filter has seven selection options: '0-2 weeks', '2-4 weeks', '4-8 weeks', '8-16 weeks', '> 16 weeks', 'Closed', and 'Cancelled'.
 - Confirm you can select/un-select a Age Category label/colored box from the Query Age Category legend and confirm the chart updates.
 - Confirm that changing the Status Group to Query Status updates the chart label to Query Status and the legend options to the Query Status filters, and that the chart itself updates.
 - Confirm the filters selected in the legend are marked by a sheer grey box and those not selected are not highlighted. Confirm that the same filters are highlighted in the Query Age Category or Query Status filter box.
@@ -103,6 +104,7 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Confirm that changing the input on the data filters causes the data listing to change what it displays to match the chosen filters.
 - Confirm that selecting bars in the chart causes the data listing to change what it displays to match the selected bar(s).
 - Confirm that search and sorting work in the data listing.
+- Confirm that the Query Age column sorts numerically and not alphanumerically (other columns should still sort alphanumerically).
 - Confirm that the Reset listing button resets the data listing to match the default view that corresponds to selected filters, and removes any search term or sorting that was in place.
 - Confirm that the export CSV button displays by default at the bottom of the data listing.
 
