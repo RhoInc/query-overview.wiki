@@ -56,7 +56,7 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 
 # Regression Tests
 ## Filters and Controls
--Confirm that the selectors, filters, chart and data listing all display by default.
+- Confirm that the selectors, filters, chart and data listing all display by default.
 - Change the input on the Group by filter, confirm that the data groups by the selected variable.
 - Confirm the new Status Group Filter is present and defaulted to Query Age Category.
 - Confirm that you can change the Status Group selection to Query Status and that the chart and table both change accordingly.
