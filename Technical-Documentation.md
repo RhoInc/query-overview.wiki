@@ -13,19 +13,19 @@ This drop-down menu is used to group the data by pre-defined status categories. 
 In addition to the status group filter, users can filter the data using the associated legend. When a user groups by a status, a legend will appear allowing users to view and interact with the options in that category. Users can interact with the legend by clicking on a colored box or the status description next to it. Upon clicking, the data will filter to show only that status and the status filter above the chart will also reflect this action. To reset the data, click on all of the statuses or the Reset chart button to view all of the data again.
 
 ## Form Filter
-This multi-select menu is used to filter the data by a selected form. Users can select any forms included in the data and the chart and interactive data listing will update with their selections. The default is set to show all forms in the data set.
+This multi-select multi-select menu is used to filter the data by a selected form. Users can select any forms included in the data and the chart and interactive data listing will update with their selections. The default is set to show all forms in the data set.
 
 ## Site Filter
-This menu is used to filter the data by site. Users can select multiple sites at a time and the chart and interactive data listing will update with their selections. The default site is set to show all sites in the data set. 
+This multi-select menu is used to filter the data by site. Users can select multiple sites at a time and the chart and interactive data listing will update with their selections. The default site is set to show all sites in the data set. 
 
 ## Marking Group Filter
-This drop-down menu is used to filter the data by marking group, or the group who opened the query. This filter does not show by default, but can be configured to show upon the project team's request. The marking groups included come from the groups represented in the data. Selecting a marking group will display the query data associated with that group.
+This multi-select menu is used to filter the data by marking group, or the group who opened the query. This filter does not show by default, but can be configured to show upon the project team's request. The marking groups included come from the groups represented in the data. Selecting a marking group will display the query data associated with that group.
 
 ## Visit Filter
-This menu displays a listing of the  visits captured in the data set. This filter does not show by default, but can be configured to show upon the project team's request. Users can select any visit included in the data.  Selecting a visit will display the query data associated with that visit.
+This multi-select menu displays a listing of the  visits captured in the data set. This filter does not show by default, but can be configured to show upon the project team's request. Users can select any visit included in the data.  Selecting a visit will display the query data associated with that visit.
 
 ## Query Age Filter 
-The multi-select allows the user to choose multiple categories of query ages to view within the chart and the interactive listing. User can select a group by clicking within the filter or select multiple by using CTRL + click to choose more than one option. The user has the ability to click on a selected option again to remove it. The filter defaults to show all age categories.
+The multi-select menu allows the user to choose multiple categories of query ages to view within the chart and the interactive listing. User can select a group by clicking within the filter or select multiple by using CTRL + click to choose more than one option. The user has the ability to click on a selected option again to remove it. The filter defaults to show all age categories.
 
 ## Status Filter
 This menu displays a listing of the  statuses in the data set. Users can select one or more at a time to filter the data by that status. The current query statuses captured are Answered, Cancelled, Closed, and Open. The default is to display all query statuses. 
