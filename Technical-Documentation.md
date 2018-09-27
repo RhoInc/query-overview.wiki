@@ -91,6 +91,12 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 ]
 }
 - When the previous settings objects have been entered, change the input on the Visit filter and confirm the chart updates.
+- Confirm the default setting for the "Show First N Groups" filter is set to "All" instead of "10".
+- Confirm you are able to see the total number of queries on the chart itself, it should appear in () next to "# of Queries" on the x-axis header.
+- Confirm that when the Show All setting is selected the chart does not indicate that there are "X More" items that could be displayed on the y-axis.
+- Confirm that a filter appears for Query Open Time and filters appropriately
+- Confirm using a dataset without the OPEN_TIME variable, that the chart still renders without this filter
+- Confirm that using grouped bar arrangement and different filter combinations, the X-axis adjusts as expected there are no visual abnormalities
 
 ## Chart
 - Hover over a form label to show the form name.
@@ -107,6 +113,7 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Confirm that the Query Age column sorts numerically and not alphanumerically (other columns should still sort alphanumerically).
 - Confirm that the Reset listing button resets the data listing to match the default view that corresponds to selected filters, and removes any search term or sorting that was in place.
 - Confirm that the export CSV button displays by default at the bottom of the data listing.
+- Confirm that uploading a dataset with a bunch of extra columns pushes the listing beyond the normal view and verify that the scroll bar appears and works as expected.
 
 ## Reset Chart
 - When the filters and controls have been used, confirm that selecting the Reset chart button clears the input and returns the chart it its default settings.
