@@ -72,9 +72,9 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Change the input on the Site filter, confirm the chart updates.
 - When bar arrangement is set to stacked, confirm that the y-axis has one bar for each variable.
 - When bar arrangement is set to grouped, confirm that the y-axis has a set of bars for each status within a variable.
-- When Group by is set to Form: Field, confirm that it displays 10 results.
+- Confirm the default setting for the "Show First N Groups" filter is set to "All" instead of "10".  Verify that it displays all of the results, which should be >25 when Group by is set to Form: Field.
+- When Group by is set to Form: Field, select 10 under Show first N groups and confirm that it displays 10 results.
 - When Group by is set to Form: Field, select 25 under Show first N groups and confirm that it displays 25 results.
-- When Group by is set to Form: Field, select All under Show first N groups and confirm that it displays >25 results.
 - Select the checkbox underneath Alphabetical? and confirm that the data has been alphabetized.
 - Unselect the checkbox underneath Alphabetical? and confirm that the data returns to the default order.
 - Enter the following settings to render the marking groups filter. Change the input on the filter and confirm the chart updates.
@@ -91,7 +91,6 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 ]
 }
 - When the previous settings objects have been entered, change the input on the Visit filter and confirm the chart updates.
-- Confirm the default setting for the "Show First N Groups" filter is set to "All" instead of "10".
 - Confirm you are able to see the total number of queries on the chart itself, it should appear in () next to "# of Queries" on the x-axis header.
 - Confirm that when the Show All setting is selected the chart does not indicate that there are "X More" items that could be displayed on the y-axis.
 - Confirm that a filter appears for Query Open Time and filters appropriately
