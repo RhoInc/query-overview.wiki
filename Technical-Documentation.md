@@ -95,7 +95,7 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Confirm that when the Show All setting is selected the chart does not indicate that there are "X More" items that could be displayed on the y-axis.
 - Confirm that a filter appears for Query Open Time and filters appropriately
 - Confirm using a dataset without the OPEN_TIME variable, that the chart still renders without this filter
-- Confirm that using grouped bar arrangement and different filter combinations, the X-axis adjusts as expected there are no visual abnormalities
+- Confirm that using grouped bar arrangement and different filter combinations, the X-axis adjusts as expected and there are no visual abnormalities
 
 ## Chart
 - Hover over a form label to show the form name.
