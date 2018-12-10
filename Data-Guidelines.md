@@ -1,49 +1,26 @@
-# Data Guidelines
-query-overview is initialized using JSON data files that match the format created by [d3.csv()](https://github.com/mbostock/d3/wiki/CSV).
-The chart requires a data set with one record per query with a form column, a field column, and a status column whose names can be customized as long as the data structure is as expected. 
+The Query Overview accepts [JSON](https://en.wikipedia.org/wiki/JSON) data of the format returned by [`d3.csv()`](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md). The renderer visualizes clinical query data with **one row per query** plus the required variables specified below.
 
-## Default Chart
-The following columns are expected in a data file used to create an instance of query-overview.
-A sample chart using this configuration is found [here](https://rhoinc.github.io/viz-library/examples/0013-query-overview/).
+## Data structure
+one record per query
 
-### Data Specification
-| Settings Variable     | Description       | Default           | Required? |
-|:----------------------|:------------------|:------------------|:----------|
-| form_col              | Form short name   | Datastr           | Y         |
-| formDescription_col   | Form description  | Form              |           |
-| field_col             | Field short name  | Field Name        | Y         |
-| fieldDescription_col  | Field description | Field             |           |
-| status_col            | Query status      | Query Status      | Y         |
-| site_col              | Site              | Site Name         | Y         |
+## Data specification
+required and optional variables:
 
-### Settings
-No customization is needed to initialize a chart when the `data` object contains all default variables above.
-Just pass an empty object (`{}`) for `settings` and initialize the chart like so: `queryOverview('body', {}).init(data)`.
-
-## Customized Chart with Additional Groupings and Filters
-The following data specs and chart settings can be used to create a chart with several custom groupings and filters, including site, visit, and marking group.
-
-### Data Specification
-| Settings Variable     | Description       | Value                          |
-|:----------------------|:------------------|:-------------------------------|
-| form_col              | Form short name   | Datastr                        |
-| formDescription_col   | Form description  | Form                           |
-| field_col             | Field short name  | Field Name                     |
-| fieldDescription_col  | Field description | Field                          |
-| status_col            | Query status      | Query Status                   |
-| filter                | Visit             | Visit/Folder                   |
-| filter                | Marking group     | Query Opened By: Marking Group |
-
-### Settings Object
-```
-     var settings =
-        {form_col            : 'Datastr'
-        ,formDescription_col : 'Form'
-        ,field_col           : 'Field Name'
-        ,fieldDescription_col: 'Field'
-        ,status_col          : 'Query Status'
-        ,filters:
-            {value_col: 'Visit/Folder', label: 'Visit'},
-            {value_col: 'Query Opened By: Marking Group', label: 'Marking Group'}
-        ]};
-```
+| Setting | Default | Data Type | Description | Required? |
+|:--------|:--------|:----------|:------------|:---------:|
+|**form_col**|formoid|string|form variable name|**Y**|
+|**formDescription_col**|ecrfpagename|string|form description variable name|**Y**|
+|**field_col**|fieldname|string|field variable name|**Y**|
+|**fieldDescription_col**|fieldname|string|field description variable name||
+|**site_col**|sitename|string|site variable name|**Y**|
+|**marking_group_col**|markinggroup|string|query origin variable name|**Y**|
+|**visit_col**|folderoid|string|visit/folder variable name|**Y**|
+|**color_by_col**|queryage|string|coloring variable name of query categorization: query age, query status, or any custom categorication|**Y**|
+|**age_col**|qdays|string|query age variable measured in days between query open date and data snapshot date|**Y**|
+|**status_col**|querystatus|string|query status variable name|**Y**|
+|**recency_category_col**|open_time|string|query recency category variable name; overrides recency_col||
+|**recency_col**|odays|string|query recency variable measured in days between query open date and data snapshot date||
+|**groups[]**|_user-defined_|array|an array of variables by which to count queries; each value of the variable is plotted on the y-axis||
+|**status_groups[]**|_user-defined_|array|an array of variables with which to stratify each group-by value, each value of which plots as a component of a stacked bar when Bar Arrangement is set to _Stacked_ or as individual bars when Bar Arrangement is set to _grouped_||
+|**filters[]**|_user-defined_|array|an array of variables with which to filter the data||
+|**details[]**|_user-defined_|array|an array of variables which will print in the listing; if unspecified all variables in data will appear in listing||
