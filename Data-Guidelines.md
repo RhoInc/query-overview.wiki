@@ -11,7 +11,7 @@ required and optional variables:
 |`form_col`|_formoid_|**character**|form variable name|**Yes**|
 |`formDescription_col`|_ecrfpagename_|**character**|form description variable name|**Yes**|
 |`field_col`|_fieldname_|**character**|field variable name|**Yes**|
-|`fieldDescription_col`|_ _|**character**|field description variable name||
+|`fieldDescription_col`||**character**|field description variable name||
 |`site_col`|_sitename_|**character**|site variable name|**Yes**|
 |`marking_group_col`|_markinggroup_|**character**|query origin variable name|**Yes**|
 |`visit_col`|_folderoid_|**character**|visit/folder variable name|**Yes**|
