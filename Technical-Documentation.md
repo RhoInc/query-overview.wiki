@@ -102,6 +102,8 @@ Add this in CAT settings to add two filters:
 { "filters": [ { "value_col": "querytext", "label": "Text" }, { "value_col": "queryresolveddt", "label": "ResolveDate" } ] }
 - Confirm Status Group has radio buttons and not a drop down menu
 - Confirm the settings form still appears
+- Confirm that the query statuses specified here are presented by query age category rather than by query status when Status Group is set to Query Age
+- Add and remove query age cutoffs (like [14, 28, 56, 112] instead of ['0-2 weeks', '2-4 weeks', ...]) and verify the Query Age filter and Status Group update as expected
 
 ## Chart
 - Hover over a form label to show the form name.
@@ -110,6 +112,9 @@ Add this in CAT settings to add two filters:
 - Click on a bar to highlight it and then confirm that the data listing table updates to only show records from the selected bar.
 - Confirm that you can click on and select/highlight multiple bars in the chart, and that the data listing updates and adds records accordingly.
 - Confirm switching Maximum Length of Cell Text from 100 to 5 truncates the text of variables. Check the cells to make sure they're truncating and displaying the full text when hovered over.
+- Confirm the Reset chart button should does not overlap the legend, regardless of which Group by option is selected.
+- Confirm when Group by is set to Form, clicking a y-axis tick label should update the Form filter to the clicked value and the Group by control to Form: Field. Also confirm, the Form filter, the y-axis label, and the Group by control label should all briefly display with underlined red text
+- Confirm clicking in the white space of the chart canvas after clicking one or more bars deselects all bars and resets the listing. Also, confirm clicking the Reset listing button does the same
 
 ## Data Listing and Download
 - Confirm that the data listing is always visible below the chart.
