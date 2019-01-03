@@ -96,6 +96,10 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Confirm that a filter appears for Query Open Time and filters appropriately
 - Confirm using a dataset without the OPEN_TIME variable, that the chart still renders without this filter
 - Confirm that using grouped bar arrangement and different filter combinations, the X-axis adjusts as expected and there are no visual abnormalities
+- Confirm that when adding the filters below that the other controls do not change from multi-selects to drop downs
+Add this in CAT settings to add two filters:
+
+{ "filters": [ { "value_col": "querytext", "label": "Text" }, { "value_col": "queryresolveddt", "label": "ResolveDate" } ] }
 
 ## Chart
 - Hover over a form label to show the form name.
@@ -103,6 +107,7 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Hover over a bar to show the number of queries associated with that group and status.
 - Click on a bar to highlight it and then confirm that the data listing table updates to only show records from the selected bar.
 - Confirm that you can click on and select/highlight multiple bars in the chart, and that the data listing updates and adds records accordingly.
+- Confirm switching Maximum Length of Cell Text from 100 to 5 truncates the text of variables. Check the cells to make sure they're truncating and displaying the full text when hovered over.
 
 ## Data Listing and Download
 - Confirm that the data listing is always visible below the chart.
@@ -116,3 +121,6 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 
 ## Reset Chart
 - When the filters and controls have been used, confirm that selecting the Reset chart button clears the input and returns the chart it its default settings.
+
+## Wiki Page
+- Confirm the Data Guidelines page in the wiki details all required and options renderer settings that serve to map input data
