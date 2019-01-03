@@ -100,6 +100,7 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 Add this in CAT settings to add two filters:
 
 { "filters": [ { "value_col": "querytext", "label": "Text" }, { "value_col": "queryresolveddt", "label": "ResolveDate" } ] }
+- Confirm Status Group has radio buttons and not a drop down menu
 
 ## Chart
 - Hover over a form label to show the form name.
