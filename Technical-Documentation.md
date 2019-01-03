@@ -101,6 +101,7 @@ Add this in CAT settings to add two filters:
 
 { "filters": [ { "value_col": "querytext", "label": "Text" }, { "value_col": "queryresolveddt", "label": "ResolveDate" } ] }
 - Confirm Status Group has radio buttons and not a drop down menu
+- Confirm the settings form still appears
 
 ## Chart
 - Hover over a form label to show the form name.
