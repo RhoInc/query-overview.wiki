@@ -60,7 +60,7 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Change the input on the Group by filter, confirm that the data groups by the selected variable.
 - Confirm the new Status Group Filter is present and defaulted to Query Age Category.
 - Confirm that you can change the Status Group selection to Query Status and that the chart and table both change accordingly.
-- Confirm that the Query Age Category, Query Status, Form, Site, Marking Group, and Visit/Folder filters are all present and that all options in each filter are selected by default.
+- Confirm that the Query Age Category, Query Status, Query Recency, Form, Site, Marking Group, and Visit/Folder filters are all present and that all options in each filter are selected by default.
 - Confirm that the filters are all multi-select and you can Ctrl+click selections off and on in each filter.
 - When the data is grouped by Form, change the input on the Form filter, confirm that the chart updates
 - When the data is grouped by form, select the form label and confirm you can view the form: field data for the selected form.
