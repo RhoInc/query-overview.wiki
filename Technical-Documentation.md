@@ -104,6 +104,21 @@ Add this in CAT settings to add two filters:
 - Confirm the settings form still appears
 - Confirm that the query statuses specified here are presented by query age category rather than by query status when Status Group is set to Query Age
 - Add and remove query age cutoffs (like [14, 28, 56, 112] instead of ['0-2 weeks', '2-4 weeks', ...]) and verify the Query Age filter and Status Group update as expected
+- Confirm that when Status Group is set to Query Age the colors of Answered, Closed, and Cancelled categories should match the colors of the same categories when Status Group is set to Query Status
+ - Confirm query recency categories have replaced query recency cutoffs ([7, 14, 30] instead of ['0-7 days', '7-14 days', '14-30 days']) by doing the following:
+    *Set recency_category_col in CAT to null.
+    *Render chart.
+    *The Query Recency filter should still appear with the categories [0-7 days', '7-14 days', '14-30 days', 'N/A'].
+    *Add and remove cutoffs and verify the filter updates as expected.
+- Confirm the settings form in CAT should allow the specification of the initial Status Group variable and the initial bar arrangement (
+    color_by_col: querystatus
+    bar_arrangement: grouped
+)
+- Confirm there is a select all option/checkbox for each filter
+- Confirm each control has a tooltip when hovering
+- Verify Answered appears in the Query Age filter and legend
+- Verify Query Recency has a max option of 30 days
+- Verify that the query statuses specified here are presented by query age category rather than by query status when Status Group is set to Query Age
 
 ## Chart
 - Hover over a form label to show the form name.
@@ -114,7 +129,7 @@ Add this in CAT settings to add two filters:
 - Confirm switching Maximum Length of Cell Text from 100 to 5 truncates the text of variables. Check the cells to make sure they're truncating and displaying the full text when hovered over.
 - Confirm the Reset chart button should does not overlap the legend, regardless of which Group by option is selected.
 - Confirm when Group by is set to Form, clicking a y-axis tick label should update the Form filter to the clicked value and the Group by control to Form: Field. Also confirm, the Form filter, the y-axis label, and the Group by control label should all briefly display with underlined red text
-- Confirm clicking in the white space of the chart canvas after clicking one or more bars deselects all bars and resets the listing. Also, confirm clicking the Reset listing button does the same
+- Confirm filters are grouped together and appear to the left of the chart. Also, confirm other controls are grouped together and appear to the right of the chart
 
 ## Data Listing and Download
 - Confirm that the data listing is always visible below the chart.
@@ -128,6 +143,7 @@ Add this in CAT settings to add two filters:
 
 ## Reset Chart
 - When the filters and controls have been used, confirm that selecting the Reset chart button clears the input and returns the chart it its default settings.
+- Confirm clicking in the white space of the chart canvas after clicking one or more bars deselects all bars and resets the listing. Also, confirm clicking the Reset listing button does the same
 
 ## Wiki Page
 - Confirm the Data Guidelines page in the wiki details all required and options renderer settings that serve to map input data
