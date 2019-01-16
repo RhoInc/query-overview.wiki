@@ -72,7 +72,7 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Change the input on the Site filter, confirm the chart updates.
 - When bar arrangement is set to stacked, confirm that the y-axis has one bar for each variable.
 - When bar arrangement is set to grouped, confirm that the y-axis has a set of bars for each status within a variable.
-- Confirm the default setting for the "Show First N Groups" filter is set to "All" instead of "10".  Verify that it displays all of the results, which should be >25 when Group by is set to Form: Field.
+- Confirm the default setting for the "Show First N Groups" filter is set to "All" instead of "10". Verify that it displays all of the results regardless of group
 - When Group by is set to Form: Field, select 10 under Show first N groups and confirm that it displays 10 results.
 - When Group by is set to Form: Field, select 25 under Show first N groups and confirm that it displays 25 results.
 - Select the checkbox underneath Alphabetical? and confirm that the data has been alphabetized.
