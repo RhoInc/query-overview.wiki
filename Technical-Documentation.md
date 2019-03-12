@@ -75,8 +75,9 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Confirm the default setting for the "Show First N Groups" filter is set to "All" instead of "10". Verify that it displays all of the results regardless of group
 - When Group by is set to Form: Field, select 10 under Show first N groups and confirm that it displays 10 results.
 - When Group by is set to Form: Field, select 25 under Show first N groups and confirm that it displays 25 results.
-- Select the checkbox underneath Alphabetical? and confirm that the data has been alphabetized.
-- Unselect the checkbox underneath Alphabetical? and confirm that the data returns to the default order.
+- Confirm that Order Groups Alphabetically? is checked by default and that the items in the chart display in alphabetical order.
+- Unselect the Order Groups Alphabetically? checkbox and confirm that the data in the chart changes to be sorted by magnitude (largest to smallest number of queries) instead of alphabetically.
+- Confirm that checking the Order Groups Alphabetically? box causes the chart to again sort in alphabetical order.
 - Enter the following settings to render the marking groups filter. Change the input on the filter and confirm the chart updates.
 {
 "filters": [
