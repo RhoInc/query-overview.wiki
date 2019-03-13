@@ -61,11 +61,14 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Confirm the new Status Group Filter is present and defaulted to Query Age Category.
 - Confirm that you can change the Status Group selection to Query Status and that the chart and table both change accordingly.
 - Confirm that the Query Age Category, Query Status, Query Recency, Form, Site, Marking Group, and Visit/Folder filters are all present and that all options in each filter are selected by default.
-- Confirm that the filters are all multi-select and you can Ctrl+click selections off and on in each filter.
+- Confirm that the filters are all multi-select and you can Ctrl+click selections off and on in each filter and that the chart and table both update accordingly.
+- Confirm that the Query Age Category filter has eight selection options: '0-2 weeks', '2-4 weeks', '4-8 weeks', '8-16 weeks', '> 16 weeks', 'Answered', 'Closed', and 'Cancelled'.
+- Confirm there is a Query Recency filter with query recency cutoffs ([7, 14, 30]) instead of query recency category ranges ['0-7 days', '7-14 days', '14-30 days'].
+- Confirm that the Query Recency filter is present, with the correct cutoff filters, even if recency_category_col is set to null and you re-render the chart in CAT.
 - When the data is grouped by Form, change the input on the Form filter, confirm that the chart updates
 - When the data is grouped by form, select the form label and confirm you can view the form: field data for the selected form.
+- Confirm that Status Group has radio buttons and not a drop down menu.
 - Confirm that when Query Age Category is selected in the Status Group, then the chart is labeled Query Age Category and the Query Age Category filters are displayed across the top of the chart. Selected Query Age Category filters should be reflected in the chart and their status should be marked in the legend by a sheer grey box.
-- Confirm that the Query Age Category filter has eight selection options: '0-2 weeks', '2-4 weeks', '4-8 weeks', '8-16 weeks', '> 16 weeks', 'Answered', 'Closed', and 'Cancelled'.
 - Confirm you can select/un-select a Age Category label/colored box from the Query Age Category legend and confirm the chart updates.
 - Confirm that changing the Status Group to Query Status updates the chart label to Query Status and the legend options to the Query Status filters, and that the chart itself updates.
 - Confirm the filters selected in the legend are marked by a sheer grey box and those not selected are not highlighted. Confirm that the same filters are highlighted in the Query Age Category or Query Status filter box.
@@ -80,23 +83,14 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Confirm that checking the Order Groups Alphabetically? box causes the chart to again sort in alphabetical order.
 - Confirm you are able to see the total number of queries on the chart itself, it should appear in () next to "# of Queries" on the x-axis header.
 - Confirm that when the Show All setting is selected the chart does not indicate that there are "X More" items that could be displayed on the y-axis.
-- Confirm that a filter appears for Query Open Time and filters appropriately
-- Confirm using a dataset without the OPEN_TIME variable, that the chart still renders without this filter
 - Confirm that using grouped bar arrangement and different filter combinations, the X-axis adjusts as expected and there are no visual abnormalities
 - Confirm that when adding the filters below that the other controls do not change from multi-selects to drop downs
 Add this in CAT settings to add two filters:
-
 { "filters": [ { "value_col": "querytext", "label": "Text" }, { "value_col": "queryresolveddt", "label": "ResolveDate" } ] }
-- Confirm Status Group has radio buttons and not a drop down menu
 - Confirm the settings form still appears
 - Confirm that the query statuses specified here are presented by query age category rather than by query status when Status Group is set to Query Age
 - Add and remove query age cutoffs (like [14, 28, 56, 112] instead of ['0-2 weeks', '2-4 weeks', ...]) and verify the Query Age filter and Status Group update as expected
 - Confirm that when Status Group is set to Query Age the colors of Answered, Closed, and Cancelled categories should match the colors of the same categories when Status Group is set to Query Status
- - Confirm query recency categories have replaced query recency cutoffs ([7, 14, 30] instead of ['0-7 days', '7-14 days', '14-30 days']) by doing the following:
-    *Set recency_category_col in CAT to null.
-    *Render chart.
-    *The Query Recency filter should still appear with the categories [0-7 days', '7-14 days', '14-30 days', 'N/A'].
-    *Add and remove cutoffs and verify the filter updates as expected.
 - Confirm the settings form in CAT should allow the specification of the initial Status Group variable and the initial bar arrangement (
     color_by_col: querystatus
     bar_arrangement: grouped
