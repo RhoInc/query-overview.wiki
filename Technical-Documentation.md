@@ -57,6 +57,7 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 # Regression Tests
 ## Filters and Controls
 - Confirm that the selectors, filters, chart and data listing all display by default.
+- Confirm filters are grouped together and appear to the left of the chart. Also, confirm other controls are grouped together and appear to the right of the chart
 - Change the input on the Group by filter, confirm that the data groups by the selected variable.
 - Confirm the new Status Group Filter is present and defaulted to Query Age Category.
 - Confirm that you can change the Status Group selection to Query Status and that the chart and table both change accordingly.
@@ -107,9 +108,8 @@ Add this in CAT settings to add two filters:
 - Hover over a bar to show the number of queries associated with that group and status.
 - Click on a bar to highlight it and then confirm that the data listing table updates to only show records from the selected bar.
 - Confirm that you can click on and select/highlight multiple bars in the chart, and that the data listing updates and adds records accordingly.
-- Confirm the Reset chart button should does not overlap the legend, regardless of which Group by option is selected.
+- Confirm the Reset chart button does not overlap the legend, regardless of which Group by option is selected.
 - Confirm when Group by is set to Form, clicking a y-axis tick label should update the Form filter to the clicked value and the Group by control to Form: Field. Also confirm, the Form filter, the y-axis label, and the Group by control label should all briefly display with underlined red text
-- Confirm filters are grouped together and appear to the left of the chart. Also, confirm other controls are grouped together and appear to the right of the chart
 
 ## Data Listing and Download
 - Confirm that the data listing is always visible below the chart.
@@ -118,8 +118,8 @@ Add this in CAT settings to add two filters:
 - Confirm that search and sorting work in the data listing.
 - Confirm that the Query Age column sorts numerically and not alphanumerically (other columns should still sort alphanumerically).
 - Confirm that the Reset listing button resets the data listing to match the default view that corresponds to selected filters, and removes any search term or sorting that was in place.
-- Confirm that the export CSV button displays by default at the bottom of the data listing.
-- Confirm switching Maximum Length of Cell Text from 100 to 5 truncates the text of variables. Check the cells to make sure they're truncating and displaying the full text when hovered over.
+- Confirm that the export CSV button displays by default at the bottom of the data listing, and that you can successfully export the data.
+- Confirm switching Maximum Length of Cell Text from 100 to 5 truncates the text of variables in the table. Check the cells to make sure they're truncating and displaying the full text when hovered over.
 - Confirm that uploading a dataset with a bunch of extra columns pushes the listing beyond the normal view and verify that the scroll bar appears and works as expected.
 
 ## Reset Chart
