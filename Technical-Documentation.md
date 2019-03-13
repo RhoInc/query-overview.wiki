@@ -78,7 +78,6 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Confirm that Order Groups Alphabetically? is checked by default and that the items in the chart display in alphabetical order.
 - Unselect the Order Groups Alphabetically? checkbox and confirm that the data in the chart changes to be sorted by magnitude (largest to smallest number of queries) instead of alphabetically.
 - Confirm that checking the Order Groups Alphabetically? box causes the chart to again sort in alphabetical order.
-- When the previous settings objects have been entered, change the input on the Visit filter and confirm the chart updates.
 - Confirm you are able to see the total number of queries on the chart itself, it should appear in () next to "# of Queries" on the x-axis header.
 - Confirm that when the Show All setting is selected the chart does not indicate that there are "X More" items that could be displayed on the y-axis.
 - Confirm that a filter appears for Query Open Time and filters appropriately
