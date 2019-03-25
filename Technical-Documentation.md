@@ -60,7 +60,7 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Confirm filters are grouped together and appear to the left of the chart. Also, confirm other controls are grouped together and appear to the right of the chart
 - Change the input on the Group by filter, confirm that the data groups by the selected variable.
 - Confirm the new Status Group Filter is present and defaulted to Query Age Category.
-- Confirm that you can change the Status Group selection to Query Status and that the chart and table both change accordingly.
+- Confirm that you can change the Status Group selection to Query Status and that the chart changes accordingly.
 - Confirm that the Query Age Category, Query Status, Query Recency, Form, Site, Marking Group, and Visit/Folder filters are all present and that all options in each filter are selected by default.
 - Confirm that the filters are all multi-select and you can Ctrl+click selections off and on in each filter and that the chart and table both update accordingly.
 - Confirm that the Query Age Category filter has eight selection options: '0-2 weeks', '2-4 weeks', '4-8 weeks', '8-16 weeks', '> 16 weeks', 'Answered', 'Closed', and 'Cancelled'.
