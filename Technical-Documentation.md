@@ -114,6 +114,7 @@ Add this in CAT settings to add two filters:
 - Confirm the Reset chart button does not overlap the legend, regardless of which Group by option is selected.
 - Confirm when Group by is set to Form, clicking a y-axis tick label should update the Form filter to the clicked value and the Group by control to Form: Field. Also confirm, the Form filter, the y-axis label, and the Group by control label should all briefly display with underlined red text
 - Confirm listing column headers have tooltips
+- Confirm hovering over an extremely narrow bar shouldn't cause it to disappear (example shown here: https://github.com/RhoInc/query-overview/issues/130)
 
 ## Data Listing and Download
 - Confirm that the data listing is always visible below the chart.
