@@ -101,8 +101,11 @@ Add this in CAT settings to add two filters:
 - Verify Answered appears in the Query Age filter and legend
 - Verify Query Recency has a max option of 30 days
 - Verify that the query statuses specified here are presented by query age category rather than by query status when Status Group is set to Query Age
+- Confirm that selecting or deselecting a Query Age filter option should select or deselect the corresponding option in the Query Status filter, and vice versa. For instance, selecting a Query Age category of Answered should select the Query Status category of Answered. (The Open query status is an exception as it maps to multiple Query Age categories. Selecting 0-2 wks in Query Age should select Open in Query Status, but deselecting a single Open Query Age category should not deselect Open)
+- Confirm the legend filter should behave the same as the previous test, i.e. the legend filter should update as the filters update and the filters should update as the legend updates.
+- Confirm the Select/Deselect All checkboxes should update as expected for the Query Age and Query Status filters
 
-## Chart
+## Chart and Listing
 - Hover over a form label to show the form name.
 - Hover over a form: field label to show the form and field name.
 - Hover over a bar to show the number of queries associated with that group and status.
@@ -110,6 +113,7 @@ Add this in CAT settings to add two filters:
 - Confirm that you can click on and select/highlight multiple bars in the chart, and that the data listing updates and adds records accordingly.
 - Confirm the Reset chart button does not overlap the legend, regardless of which Group by option is selected.
 - Confirm when Group by is set to Form, clicking a y-axis tick label should update the Form filter to the clicked value and the Group by control to Form: Field. Also confirm, the Form filter, the y-axis label, and the Group by control label should all briefly display with underlined red text
+- Confirm listing column headers have tooltips
 
 ## Data Listing and Download
 - Confirm that the data listing is always visible below the chart.
@@ -128,3 +132,5 @@ Add this in CAT settings to add two filters:
 
 ## Wiki Page
 - Confirm the Data Guidelines page in the wiki details all required and options renderer settings that serve to map input data
+- Confirm links in the README and wiki work https://github.com/RhoInc/query-overview/blob/update-schema-and-readme/README.md
+- Confirm images and gifs in the wiki are up-to-date https://github.com/RhoInc/query-overview/blob/update-schema-and-readme/README.md
