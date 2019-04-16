@@ -64,7 +64,6 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 - Confirm that the Query Age Category, Query Status, Query Recency, Form, Site, Marking Group, and Visit/Folder filters are all present and that all options in each filter are selected by default.
 - Confirm that the filters are all multi-select and you can Ctrl+click selections off and on in each filter and that the chart and table both update accordingly.
 - Confirm that the Query Age Category filter has eight selection options: '0-2 weeks', '2-4 weeks', '4-8 weeks', '8-16 weeks', '> 16 weeks', 'Answered', 'Closed', and 'Cancelled'.
-- Confirm there is a Query Recency filter with query recency cutoffs ([7, 14, 30]) instead of query recency category ranges ['0-7 days', '7-14 days', '14-30 days'].
 - Confirm that the Query Recency filter is present, with the correct cutoff filters, even if recency_category_col is set to null and you re-render the chart in CAT.
 - When the data is grouped by Form, change the input on the Form filter, confirm that the chart updates
 - When the data is grouped by form, select the form label and confirm you can view the form: field data for the selected form.
