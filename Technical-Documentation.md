@@ -98,7 +98,7 @@ Add this in CAT settings to add two filters:
 - Confirm there is a select all option/checkbox for each filter
 - Confirm each control has a tooltip when hovering
 - Verify Answered appears in the Query Age filter and legend
-- Verify Query Recency has a max option of 30 days
+- Verify Query Recency has a max option of >30 days
 - Verify that the query statuses specified here are presented by query age category rather than by query status when Status Group is set to Query Age
 - Confirm that selecting or deselecting a Query Age filter option should select or deselect the corresponding option in the Query Status filter, and vice versa. For instance, selecting a Query Age category of Answered should select the Query Status category of Answered. (The Open query status is an exception as it maps to multiple Query Age categories. Selecting 0-2 wks in Query Age should select Open in Query Status, but deselecting a single Open Query Age category should not deselect Open)
 - Confirm the legend filter should behave the same as the previous test, i.e. the legend filter should update as the filters update and the filters should update as the legend updates.
