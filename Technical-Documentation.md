@@ -124,7 +124,8 @@ Add this in CAT settings to add two filters:
 - Confirm that the Reset listing button resets the data listing to match the default view that corresponds to selected filters, and removes any search term or sorting that was in place.
 - Confirm that the export CSV button displays by default at the bottom of the data listing, and that you can successfully export the data.
 - Confirm switching Maximum Length of Cell Text from 100 to 5 truncates the text of variables in the table. Check the cells to make sure they're truncating and displaying the full text when hovered over.
-- Confirm that uploading a dataset with a bunch of extra columns pushes the listing beyond the normal view and verify that the scroll bar appears and works as expected.
+- Confirm that a scroll bar appears if the listing table is larger than the container page and the scroll bar appears above the table
+- Confirm that zooming out so the table fits on the page makes the scroll bar disappear
 
 ## Reset Chart
 - When the filters and controls have been used, confirm that selecting the Reset chart button clears the input and returns the chart it its default settings.
