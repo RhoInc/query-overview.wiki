@@ -120,7 +120,7 @@ Add this in CAT settings to add two filters:
 - Confirm that changing the input on the data filters causes the data listing to change what it displays to match the chosen filters.
 - Confirm that selecting bars in the chart causes the data listing to change what it displays to match the selected bar(s).
 - Confirm that search and sorting work in the data listing.
-- Confirm that the Query Age column sorts numerically and not alphanumerically (other columns should still sort alphanumerically).
+- Confirm that the Query Age (days) and Query Recency (days) columns sort numerically and not alphanumerically (other columns should still sort alphanumerically).
 - Confirm that the Reset listing button resets the data listing to match the default view that corresponds to selected filters, and removes any search term or sorting that was in place.
 - Confirm that the export CSV button displays by default at the bottom of the data listing, and that you can successfully export the data.
 - Confirm switching Maximum Length of Cell Text from 100 to 5 truncates the text of variables in the table. Check the cells to make sure they're truncating and displaying the full text when hovered over.
