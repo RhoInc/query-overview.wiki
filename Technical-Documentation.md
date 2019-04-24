@@ -133,5 +133,5 @@ Add this in CAT settings to add two filters:
 
 ## Wiki Page
 - Confirm the Data Guidelines page in the wiki details all required and options renderer settings that serve to map input data
-- Confirm links in the README and wiki work https://github.com/RhoInc/query-overview/blob/master/README.md
-- Confirm images and gifs in the wiki are up-to-date Confirm images and gifs in the wiki are up-to-date https://github.com/RhoInc/query-overview/blob/master/README.md
+- Confirm links in the README and wiki work https://github.com/RhoInc/query-overview/blob/master/README.md (this release will fix the broken link, dev version is here: https://github.com/RhoInc/query-overview/blob/dev-v2.1.0/README.md)
+- Confirm images and gifs in the wiki are up-to-date Confirm images and gifs in the wiki are up-to-date https://github.com/RhoInc/query-overview/blob/master/README.md (this release will fix the broken link, dev version is here: https://github.com/RhoInc/query-overview/blob/dev-v2.1.0/README.md)
